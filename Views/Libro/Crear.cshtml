@@ -1,0 +1,29 @@
+@model BibliotecaMVC.Models.Libro
+
+<h1>Crear Libro</h1>
+
+<form asp-controller="Libro" asp-action="Crear" method="post">
+
+    <label>Codigo Libro</label>
+    <input asp-for="CodigoLibro" />
+    <br />
+
+    <label>Titulo</label>
+    <input asp-for="Titulo" />
+    <br />
+
+    <label>Año Publicacion</label>
+    <input asp-for="AnioPublicacion" type="number"/>
+    <br />
+
+    <label>Stock</label>
+    <input asp-for="Stock" type="number"/>
+    <br />
+
+    <button type="submit">Guardar</button>
+
+</form>
+
+<a href="@Url.Action("Index","Libro")">
+    Volver
+</a>

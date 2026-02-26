@@ -1,0 +1,31 @@
+<h1>Libros</h1>
+
+<a href="@Url.Action("Crear", "Libro")">Nuevo Libro</a>
+
+<table border="1">
+
+<tr>
+<th>Codigo</th>
+<th>Titulo</th>
+<th>Stock</th>
+<th>Accion</th>
+</tr>
+
+@foreach(var libro in Model)
+{
+<tr>
+
+<td>@libro.CodigoLibro</td>
+<td>@libro.Titulo</td>
+<td>@libro.Stock</td>
+
+<td>
+<a href="/Libro/Eliminar/@libro.IdLibro">
+Eliminar
+</a>
+</td>
+
+</tr>
+}
+
+</table>

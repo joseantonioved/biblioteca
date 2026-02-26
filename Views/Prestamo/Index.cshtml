@@ -1,0 +1,33 @@
+<h1>Prestamos</h1>
+
+<a href="/Prestamo/Crear">Nuevo Prestamo</a>
+
+<table border="1">
+
+<tr>
+<th>Codigo</th>
+<th>Persona</th>
+<th>Estado</th>
+<th>Accion</th>
+</tr>
+
+@foreach(var p in Model)
+{
+<tr>
+
+<td>@p.CodigoPrestamo</td>
+
+<td>@p.NombrePersona</td>
+
+<td>@p.Estado</td>
+
+<td>
+<a href="/Prestamo/Devolver/@p.IdPrestamo">
+Devolver
+</a>
+</td>
+
+</tr>
+}
+
+</table>
