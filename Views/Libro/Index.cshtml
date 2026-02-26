@@ -1,16 +1,32 @@
+@section Styles {
+<link rel="stylesheet" href="~/css/site.css" />
+}
 <h1>Libros</h1>
+
+
+<div class="contenedor-busqueda">
+    <form  method="get" action="@Url.Action("Index", "Libro")">
+        <label for="codigoLibro">Buscar libro por código:</label>
+        <input type="text" id="codigoLibro" name="codigoLibro" placeholder="Ingresa el código del libro" />
+        <button type="submit" class="btn btn-primary">Buscar libro</button>
+    </form>
+</div>
 
 <a href="@Url.Action("Crear", "Libro")">Nuevo Libro</a>
 
-<table border="1">
 
+@if (Model.Count > 0)
+{
+<table border="1">
+<thead>
 <tr>
 <th>Codigo</th>
 <th>Titulo</th>
-<th>Stock</th>
+<th>Cantidad</th>
 <th>Accion</th>
 </tr>
-
+</thead>
+<tbody>
 @foreach(var libro in Model)
 {
 <tr>
@@ -27,5 +43,10 @@ Eliminar
 
 </tr>
 }
-
+</tbody>
 </table>
+}
+else
+{
+<p style="color: #666; margin-top: 20px;">No hay libros registrados o no se encontraron resultados para su búsqueda.</p>
+}

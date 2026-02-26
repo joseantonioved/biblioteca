@@ -3,8 +3,8 @@
 <h1>Crear Libro</h1>
 
 <form asp-controller="Libro" asp-action="Crear" method="post">
-
-    <label>Codigo Libro</label>
+    <table>
+    <label>Codigo del libro</label>
     <input asp-for="CodigoLibro" />
     <br />
 
@@ -12,15 +12,16 @@
     <input asp-for="Titulo" />
     <br />
 
-    <label>Año Publicacion</label>
+    <label>Año de Publicacion</label>
     <input asp-for="AnioPublicacion" type="number"/>
     <br />
 
-    <label>Stock</label>
+    <label>Cantidad</label>
     <input asp-for="Stock" type="number"/>
     <br />
+    </table>
 
-    <button type="submit">Guardar</button>
+    <button type="submit">Guardar libro</button>
 
 </form>
 

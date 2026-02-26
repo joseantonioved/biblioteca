@@ -11,7 +11,7 @@ namespace BibliotecaMVC.Models
         public int IdDetallePrestamo { get; set; }
 
         [Column("codigo_detalleprestamo")]
-        public string CodigoDetallePrestamo { get; set; }
+        public string CodigoDetallePrestamo { get; set; } = string.Empty;
 
         [Column("id_prestamo")]
         public int IdPrestamo { get; set; }

@@ -11,10 +11,10 @@ namespace BibliotecaMVC.Models
         public int IdPrestamo { get; set; }
 
         [Column("codigo_prestamo")]
-        public string CodigoPrestamo { get; set; }
+        public string CodigoPrestamo { get; set; } = string.Empty;
 
         [Column("nombre_persona")]
-        public string NombrePersona { get; set; }
+        public string NombrePersona { get; set; } = string.Empty;
 
         [Column("fecha_prestamo")]
         public DateTime FechaPrestamo { get; set; }
@@ -26,6 +26,6 @@ namespace BibliotecaMVC.Models
         public DateTime? FechaDevolucionReal { get; set; }
 
         [Column("estado")]
-        public string Estado { get; set; }
+        public string Estado { get; set; } = string.Empty;
     }
 }

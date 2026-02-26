@@ -38,7 +38,6 @@ app.UseRouting();
 app.UseAuthorization();
 
 
-// Ruta por defecto (puedes cambiar Home por Libro si quieres)
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Libro}/{action=Index}/{id?}");

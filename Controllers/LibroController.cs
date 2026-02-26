@@ -13,10 +13,17 @@ namespace BibliotecaMVC.Controllers
             this.context = context;
         }
 
-        public IActionResult Index()
+        public IActionResult Index(string codigoLibro)
         {
-            var lista = context.Libros.ToList();
-            return View(lista);
+           
+            if (string.IsNullOrWhiteSpace(codigoLibro))
+            {
+                return View(new List<Libro>());
+            }
+
+           
+            var libro = context.Libros.Where(l => l.CodigoLibro.Contains(codigoLibro)).ToList();
+            return View(libro);
         }
 
         public IActionResult Crear()

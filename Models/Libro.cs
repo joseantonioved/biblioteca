@@ -11,10 +11,10 @@ namespace BibliotecaMVC.Models
         public int IdLibro { get; set; }
 
         [Column("codigo_libro")]
-        public string CodigoLibro { get; set; }
+        public string CodigoLibro { get; set; } = string.Empty;
 
         [Column("titulo")]
-        public string Titulo { get; set; }
+        public string Titulo { get; set; } = string.Empty;
 
         [Column("anio_publicacion")]
         public int? AnioPublicacion { get; set; }
