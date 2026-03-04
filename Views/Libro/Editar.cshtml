@@ -1,0 +1,33 @@
+@model BibliotecaMVC.Models.Libro
+
+<h1>Editar Libro</h1>
+
+<form method="post" action="@Url.Action("Editar", "Libro")">
+
+    <input type="hidden" name="IdLibro" value="@Model.IdLibro" />
+    <input type="hidden" name="CodigoLibro" value="@Model.CodigoLibro" />
+
+    <div>
+        <label>Código del libro:</label>
+        <input type="text" value="@Model.CodigoLibro" disabled />
+    </div>
+
+    <div>
+        <label for="Titulo">Título:</label>
+        <input type="text" id="Titulo" name="Titulo" value="@Model.Titulo" required />
+    </div>
+
+    <div>
+        <label for="AnioPublicacion">Año de publicación:</label>
+        <input type="number" id="AnioPublicacion" name="AnioPublicacion" value="@Model.AnioPublicacion" />
+    </div>
+
+    <div>
+        <label for="Stock">Stock:</label>
+        <input type="number" id="Stock" name="Stock" value="@Model.Stock" required />
+    </div>
+
+    <button type="submit" class="btn btn-success">Guardar cambios</button>
+    <a href="@Url.Action("Index", "Libro")" class="btn btn-secondary">Cancelar</a>
+
+</form>

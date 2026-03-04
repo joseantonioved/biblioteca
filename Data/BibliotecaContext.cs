@@ -11,9 +11,5 @@ namespace BibliotecaMVC.Data
         }
 
         public DbSet<Libro> Libros { get; set; }
-
-        public DbSet<Prestamo> Prestamos { get; set; }
-
-        public DbSet<DetallePrestamo> DetallePrestamo { get; set; }
     }
 }
